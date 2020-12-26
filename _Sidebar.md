@@ -1,1 +1,0 @@
-Support my work: paypal.me/samymarboy
